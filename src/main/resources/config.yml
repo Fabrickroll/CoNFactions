@@ -1,0 +1,31 @@
+power-regen-per-minute: 0.1
+power-loss-on-death: 0.10
+start-power: 5.0
+power-per-claim: 1.0
+minutes-per-shard: 10
+start-money: 1000
+# Sell price = buy price * sell-ratio * boost. Boost is capped so selling can never beat buying.
+sell-ratio: 0.25
+max-sell-multiplier: 3.0
+max-sell-vs-buy: 0.9
+shard-price-money: 10000
+shard-booster-price: 250000
+shard-booster-mult: 3.0
+shard-booster-minutes: 30
+shard-book-price: 400000
+shard-book-shards: 50
+sell-booster-minutes: 30
+sell-booster-prices:
+  '1.5': 100000
+  '2.0': 250000
+  '3.0': 600000
+# Optional per-item buy price overrides, e.g. DIAMOND: 3000
+price-overrides: {}
+
+# Absolute sell caps (apply even with boosters). Dragon egg sells well, but nowhere near a grinder's wealth.
+sell-caps:
+  DRAGON_EGG: 25000
+warfare:
+  rocket-power: 2
+  territory-vertical: 20
+  max-tnt-yield: 25
