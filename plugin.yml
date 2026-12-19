@@ -1,7 +1,7 @@
 name: CoNFactions
 main: com.confactions.CoNFactions
 version: 1.0.0
-api-version: '26.4'
+api-version: '26.2'
 description: Factions, economy, shards, shop and virtual spawners.
 commands:
   f:
