@@ -26,14 +26,14 @@ public class Prices {
     }
 
     public static boolean inShop(Material m) {
-        if (m.isLegacy() || !m.isItem() || m.isAir()) return false;
         String n = m.name();
+        if (n.startsWith("LEGACY_") || !m.isItem() || m.isAir()) return false;
         // spawners are shard-shop only; admin/technical items are never sold
         if (n.equals("SPAWNER") || n.equals("TRIAL_SPAWNER") || n.equals("BEDROCK") || n.equals("BARRIER") || n.equals("LIGHT")
                 || n.contains("COMMAND_BLOCK") || n.equals("STRUCTURE_BLOCK") || n.equals("STRUCTURE_VOID") || n.equals("JIGSAW")
                 || n.equals("DEBUG_STICK") || n.equals("KNOWLEDGE_BOOK") || n.equals("END_PORTAL_FRAME") || n.equals("REINFORCED_DEEPSLATE")
                 || n.equals("PETRIFIED_OAK_SLAB") || n.equals("TEST_BLOCK") || n.equals("TEST_INSTANCE_BLOCK") || n.equals("VAULT")
-                || n.equals("OMINOUS_TRIAL_KEY") || n.equals("TRIAL_KEY") || n.equals("FROGSPAWN") && false) return false;
+                || n.equals("OMINOUS_TRIAL_KEY") || n.equals("TRIAL_KEY")) return false;
         return true;
     }
 
