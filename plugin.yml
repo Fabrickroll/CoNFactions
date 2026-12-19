@@ -1,0 +1,31 @@
+name: CoNFactions
+main: com.confactions.CoNFactions
+version: 1.0.0
+api-version: '26.4'
+description: Factions, economy, shards, shop and virtual spawners.
+commands:
+  f:
+    description: Faction commands
+    aliases: [faction]
+  shop:
+    description: Infinite shop
+  sell:
+    description: Sell items
+  bal:
+    description: Balance
+    aliases: [balance, money]
+  baltop:
+    description: Faction economy leaderboard
+  pay:
+    description: Pay a player
+  shards:
+    description: Show shards
+  shardshop:
+    description: Shard shop
+  spawners:
+    description: Virtual spawners
+permissions:
+  conf.admin:
+    default: op
+  conf.admin.bypass:
+    default: op
