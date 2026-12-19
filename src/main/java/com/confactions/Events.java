@@ -237,7 +237,7 @@ public class Events implements Listener {
             FireworkMeta m = fw.getFireworkMeta();
             m.setPower(pl.getConfig().getInt("warfare.rocket-power", 2));
             for (int i = 0; i < def.stars(); i++)
-                m.addEffect(FireworkEffect.builder().with(FireworkEffect.Type.LARGE_BALL).withColor(cols[i % cols.length])
+                m.addEffect(FireworkEffect.builder().with(FireworkEffect.Type.BALL_LARGE).withColor(cols[i % cols.length])
                         .withFade(Color.BLACK).flicker(i % 2 == 0).build());
             fw.setFireworkMeta(m);
             fw.setShooter(p);
